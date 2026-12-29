@@ -37,7 +37,7 @@ revealOnScroll();
 // Crée une application sur https://developer.spotify.com/dashboard
 // puis renseigne son Client ID et l'URL exacte de ce site dans les Redirect URIs.
 (() => {
-    const SPOTIFY_CLIENT_ID = "TON_CLIENT_ID_SPOTIFY";
+    const SPOTIFY_CLIENT_ID = "7d5f11f1c4014dfc8b73ff55d1864895";
     const REDIRECT_URI = window.location.origin + window.location.pathname;
     const SCOPES = "user-read-recently-played";
 
